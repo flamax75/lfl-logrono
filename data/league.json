@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-09T01:04:37.356386+00:00",
+  "updatedAt": "2026-12-09T12:37:35.724797+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -88,22 +88,10 @@
           "proTeamId": 28,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 17.35835713,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": 3953687,
-          "name": "Brandon Aubrey",
-          "proTeamId": 6,
-          "positionId": 5,
-          "position": "K",
-          "slotId": 17,
-          "slot": "K",
-          "points": null,
-          "projection": 0.0,
           "scoringPeriodId": 14
         },
         {
@@ -112,8 +100,8 @@
           "proTeamId": 9,
           "positionId": 4,
           "position": "TE",
-          "slotId": 6,
-          "slot": "TE",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 7.70793804,
           "scoringPeriodId": 14
@@ -155,39 +143,15 @@
           "scoringPeriodId": 14
         },
         {
-          "id": 4361432,
-          "name": "Romeo Doubs",
-          "proTeamId": 17,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 9.15493277,
-          "scoringPeriodId": 14
-        },
-        {
           "id": 4361411,
           "name": "Pat Freiermuth",
           "proTeamId": 23,
           "positionId": 4,
           "position": "TE",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 6,
+          "slot": "TE",
           "points": null,
           "projection": 6.58424825,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": 4685261,
-          "name": "Germie Bernard",
-          "proTeamId": 23,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 5.992097,
           "scoringPeriodId": 14
         },
         {
@@ -196,8 +160,8 @@
           "proTeamId": 12,
           "positionId": 16,
           "position": "D/ST",
-          "slotId": 16,
-          "slot": "D/ST",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 6.41467849,
           "scoringPeriodId": 14
@@ -212,6 +176,42 @@
           "slot": "BN",
           "points": null,
           "projection": 12.12389306,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 4432762,
+          "name": "Shedeur Sanders",
+          "proTeamId": 5,
+          "positionId": 1,
+          "position": "QB",
+          "slotId": 0,
+          "slot": "QB",
+          "points": null,
+          "projection": 16.08372222,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 3124679,
+          "name": "Jason Sanders",
+          "proTeamId": 20,
+          "positionId": 5,
+          "position": "K",
+          "slotId": 17,
+          "slot": "K",
+          "points": null,
+          "projection": 13.98749847,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": -16013,
+          "name": "Raiders D/ST",
+          "proTeamId": 13,
+          "positionId": 16,
+          "position": "D/ST",
+          "slotId": 16,
+          "slot": "D/ST",
+          "points": null,
+          "projection": 8.15211535,
           "scoringPeriodId": 14
         }
       ]
@@ -314,22 +314,10 @@
           "proTeamId": 20,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 9.0120972,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": -16030,
-          "name": "Jaguars D/ST",
-          "proTeamId": 30,
-          "positionId": 16,
-          "position": "D/ST",
-          "slotId": 16,
-          "slot": "D/ST",
-          "points": null,
-          "projection": 7.16958636,
           "scoringPeriodId": 14
         },
         {
@@ -369,25 +357,13 @@
           "scoringPeriodId": 14
         },
         {
-          "id": 4360438,
-          "name": "Brandon Aiyuk",
-          "proTeamId": 0,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": null,
-          "scoringPeriodId": 14
-        },
-        {
           "id": 4362619,
           "name": "Chris Rodriguez Jr.",
           "proTeamId": 30,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 4.22819844,
           "scoringPeriodId": 14
@@ -410,10 +386,34 @@
           "proTeamId": 19,
           "positionId": 2,
           "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 2.37041219,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": -16003,
+          "name": "Bears D/ST",
+          "proTeamId": 3,
+          "positionId": 16,
+          "position": "D/ST",
+          "slotId": 16,
+          "slot": "D/ST",
+          "points": null,
+          "projection": 8.50902105,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 4596334,
+          "name": "Keaton Mitchell",
+          "proTeamId": 24,
+          "positionId": 2,
+          "position": "RB",
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 2.37041219,
+          "projection": 9.13739446,
           "scoringPeriodId": 14
         }
       ]
@@ -713,18 +713,6 @@
           "scoringPeriodId": 14
         },
         {
-          "id": 4685512,
-          "name": "Jadarian Price",
-          "proTeamId": 26,
-          "positionId": 2,
-          "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 0.0,
-          "scoringPeriodId": 14
-        },
-        {
           "id": 4047650,
           "name": "DK Metcalf",
           "proTeamId": 23,
@@ -845,18 +833,6 @@
           "scoringPeriodId": 14
         },
         {
-          "id": 2977187,
-          "name": "Cooper Kupp",
-          "proTeamId": 26,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 5.01349296,
-          "scoringPeriodId": 14
-        },
-        {
           "id": -16021,
           "name": "Eagles D/ST",
           "proTeamId": 21,
@@ -866,6 +842,30 @@
           "slot": "D/ST",
           "points": null,
           "projection": 6.85236569,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 4243331,
+          "name": "Cade Otton",
+          "proTeamId": 27,
+          "positionId": 4,
+          "position": "TE",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 7.61209833,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 4887558,
+          "name": "Emanuel Wilson",
+          "proTeamId": 26,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 7.93106077,
           "scoringPeriodId": 14
         }
       ]
@@ -980,8 +980,8 @@
           "proTeamId": 7,
           "positionId": 2,
           "position": "RB",
-          "slotId": 21,
-          "slot": "IR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 10.96561551,
           "scoringPeriodId": 14
@@ -1514,8 +1514,8 @@
           "proTeamId": 6,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 0.0,
           "scoringPeriodId": 14
@@ -1586,8 +1586,8 @@
           "proTeamId": 34,
           "positionId": 3,
           "position": "WR",
-          "slotId": 21,
-          "slot": "IR",
+          "slotId": 4,
+          "slot": "WR",
           "points": null,
           "projection": 8.68096655,
           "scoringPeriodId": 14
@@ -1686,18 +1686,6 @@
           "slot": "BN",
           "points": null,
           "projection": 8.36322094,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": -16004,
-          "name": "Bengals D/ST",
-          "proTeamId": 4,
-          "positionId": 16,
-          "position": "D/ST",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 5.87686563,
           "scoringPeriodId": 14
         }
       ]
@@ -2132,8 +2120,8 @@
           "proTeamId": 13,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 16.35616693,
           "scoringPeriodId": 14
@@ -2144,8 +2132,8 @@
           "proTeamId": 13,
           "positionId": 4,
           "position": "TE",
-          "slotId": 21,
-          "slot": "IR",
+          "slotId": 6,
+          "slot": "TE",
           "points": null,
           "projection": 15.62008081,
           "scoringPeriodId": 14
@@ -2252,8 +2240,8 @@
           "proTeamId": 15,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 13.75783216,
           "scoringPeriodId": 14
@@ -2288,22 +2276,10 @@
           "proTeamId": 17,
           "positionId": 4,
           "position": "TE",
-          "slotId": 6,
-          "slot": "TE",
-          "points": null,
-          "projection": 7.02700199,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": 4366031,
-          "name": "Tank Dell",
-          "proTeamId": 34,
-          "positionId": 3,
-          "position": "WR",
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 7.93599891,
+          "projection": 7.02700199,
           "scoringPeriodId": 14
         }
       ]
@@ -4612,7 +4588,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 14,
           "homePoints": 0.0,
-          "homeProjection": 100.45325005,
+          "homeProjection": 113.34356577,
           "homeRoster": [
             {
               "id": 4426502,
@@ -4692,22 +4668,10 @@
               "proTeamId": 20,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 9.0120972,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": -16030,
-              "name": "Jaguars D/ST",
-              "proTeamId": 30,
-              "positionId": 16,
-              "position": "D/ST",
-              "slotId": 16,
-              "slot": "D/ST",
-              "points": null,
-              "projection": 7.16958636,
               "scoringPeriodId": 14
             },
             {
@@ -4747,25 +4711,13 @@
               "scoringPeriodId": 14
             },
             {
-              "id": 4360438,
-              "name": "Brandon Aiyuk",
-              "proTeamId": 0,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": null,
-              "scoringPeriodId": 14
-            },
-            {
               "id": 4362619,
               "name": "Chris Rodriguez Jr.",
               "proTeamId": 30,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 4.22819844,
               "scoringPeriodId": 14
@@ -4788,15 +4740,39 @@
               "proTeamId": 19,
               "positionId": 2,
               "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 2.37041219,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": -16003,
+              "name": "Bears D/ST",
+              "proTeamId": 3,
+              "positionId": 16,
+              "position": "D/ST",
+              "slotId": 16,
+              "slot": "D/ST",
+              "points": null,
+              "projection": 8.50902105,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": 4596334,
+              "name": "Keaton Mitchell",
+              "proTeamId": 24,
+              "positionId": 2,
+              "position": "RB",
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 2.37041219,
+              "projection": 9.13739446,
               "scoringPeriodId": 14
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 100.45325005,
+          "homeLiveProjection": 113.34356577,
           "awayPoints": 0.0,
           "awayProjection": 98.38098151,
           "awayRoster": [
@@ -4834,18 +4810,6 @@
               "slot": "BN",
               "points": null,
               "projection": 13.28395499,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": 4685512,
-              "name": "Jadarian Price",
-              "proTeamId": 26,
-              "positionId": 2,
-              "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 0.0,
               "scoringPeriodId": 14
             },
             {
@@ -4969,18 +4933,6 @@
               "scoringPeriodId": 14
             },
             {
-              "id": 2977187,
-              "name": "Cooper Kupp",
-              "proTeamId": 26,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 5.01349296,
-              "scoringPeriodId": 14
-            },
-            {
               "id": -16021,
               "name": "Eagles D/ST",
               "proTeamId": 21,
@@ -4990,6 +4942,30 @@
               "slot": "D/ST",
               "points": null,
               "projection": 6.85236569,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": 4243331,
+              "name": "Cade Otton",
+              "proTeamId": 27,
+              "positionId": 4,
+              "position": "TE",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 7.61209833,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": 4887558,
+              "name": "Emanuel Wilson",
+              "proTeamId": 26,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 7.93106077,
               "scoringPeriodId": 14
             }
           ],
@@ -5426,7 +5402,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 14,
           "homePoints": 0.0,
-          "homeProjection": 107.41186819,
+          "homeProjection": 116.09283474,
           "homeRoster": [
             {
               "id": 4241389,
@@ -5434,8 +5410,8 @@
               "proTeamId": 6,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 0.0,
               "scoringPeriodId": 14
@@ -5506,8 +5482,8 @@
               "proTeamId": 34,
               "positionId": 3,
               "position": "WR",
-              "slotId": 21,
-              "slot": "IR",
+              "slotId": 4,
+              "slot": "WR",
               "points": null,
               "projection": 8.68096655,
               "scoringPeriodId": 14
@@ -5607,24 +5583,12 @@
               "points": null,
               "projection": 8.36322094,
               "scoringPeriodId": 14
-            },
-            {
-              "id": -16004,
-              "name": "Bengals D/ST",
-              "proTeamId": 4,
-              "positionId": 16,
-              "position": "D/ST",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 5.87686563,
-              "scoringPeriodId": 14
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 107.41186819,
+          "homeLiveProjection": 116.09283474,
           "awayPoints": 0.0,
-          "awayProjection": 126.71738719,
+          "awayProjection": 137.90880078,
           "awayRoster": [
             {
               "id": 4429795,
@@ -5644,8 +5608,8 @@
               "proTeamId": 13,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 16.35616693,
               "scoringPeriodId": 14
@@ -5656,8 +5620,8 @@
               "proTeamId": 13,
               "positionId": 4,
               "position": "TE",
-              "slotId": 21,
-              "slot": "IR",
+              "slotId": 6,
+              "slot": "TE",
               "points": null,
               "projection": 15.62008081,
               "scoringPeriodId": 14
@@ -5764,8 +5728,8 @@
               "proTeamId": 15,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 13.75783216,
               "scoringPeriodId": 14
@@ -5800,27 +5764,15 @@
               "proTeamId": 17,
               "positionId": 4,
               "position": "TE",
-              "slotId": 6,
-              "slot": "TE",
-              "points": null,
-              "projection": 7.02700199,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": 4366031,
-              "name": "Tank Dell",
-              "proTeamId": 34,
-              "positionId": 3,
-              "position": "WR",
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 7.93599891,
+              "projection": 7.02700199,
               "scoringPeriodId": 14
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 126.71738719
+          "awayLiveProjection": 137.90880078
         },
         {
           "id": 83,
@@ -5925,8 +5877,8 @@
               "proTeamId": 7,
               "positionId": 2,
               "position": "RB",
-              "slotId": 21,
-              "slot": "IR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 10.96561551,
               "scoringPeriodId": 14
@@ -6228,7 +6180,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 14,
           "homePoints": 0.0,
-          "homeProjection": 117.14508327,
+          "homeProjection": 130.47169391,
           "homeRoster": [
             {
               "id": 4379399,
@@ -6284,22 +6236,10 @@
               "proTeamId": 28,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 17.35835713,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": 3953687,
-              "name": "Brandon Aubrey",
-              "proTeamId": 6,
-              "positionId": 5,
-              "position": "K",
-              "slotId": 17,
-              "slot": "K",
-              "points": null,
-              "projection": 0.0,
               "scoringPeriodId": 14
             },
             {
@@ -6308,8 +6248,8 @@
               "proTeamId": 9,
               "positionId": 4,
               "position": "TE",
-              "slotId": 6,
-              "slot": "TE",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 7.70793804,
               "scoringPeriodId": 14
@@ -6351,39 +6291,15 @@
               "scoringPeriodId": 14
             },
             {
-              "id": 4361432,
-              "name": "Romeo Doubs",
-              "proTeamId": 17,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 9.15493277,
-              "scoringPeriodId": 14
-            },
-            {
               "id": 4361411,
               "name": "Pat Freiermuth",
               "proTeamId": 23,
               "positionId": 4,
               "position": "TE",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 6,
+              "slot": "TE",
               "points": null,
               "projection": 6.58424825,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": 4685261,
-              "name": "Germie Bernard",
-              "proTeamId": 23,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 5.992097,
               "scoringPeriodId": 14
             },
             {
@@ -6392,8 +6308,8 @@
               "proTeamId": 12,
               "positionId": 16,
               "position": "D/ST",
-              "slotId": 16,
-              "slot": "D/ST",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 6.41467849,
               "scoringPeriodId": 14
@@ -6409,10 +6325,46 @@
               "points": null,
               "projection": 12.12389306,
               "scoringPeriodId": 14
+            },
+            {
+              "id": 4432762,
+              "name": "Shedeur Sanders",
+              "proTeamId": 5,
+              "positionId": 1,
+              "position": "QB",
+              "slotId": 0,
+              "slot": "QB",
+              "points": null,
+              "projection": 16.08372222,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": 3124679,
+              "name": "Jason Sanders",
+              "proTeamId": 20,
+              "positionId": 5,
+              "position": "K",
+              "slotId": 17,
+              "slot": "K",
+              "points": null,
+              "projection": 13.98749847,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": -16013,
+              "name": "Raiders D/ST",
+              "proTeamId": 13,
+              "positionId": 16,
+              "position": "D/ST",
+              "slotId": 16,
+              "slot": "D/ST",
+              "points": null,
+              "projection": 8.15211535,
+              "scoringPeriodId": 14
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 117.14508327,
+          "homeLiveProjection": 130.47169391,
           "awayPoints": 0.0,
           "awayProjection": 103.33289438,
           "awayRoster": [
