@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-10T03:36:14.422839+00:00",
+  "updatedAt": "2026-12-10T18:52:04.265535+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -1918,8 +1918,8 @@
           "proTeamId": 16,
           "positionId": 3,
           "position": "WR",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 4,
+          "slot": "WR",
           "points": null,
           "projection": 19.69062701,
           "scoringPeriodId": 14
@@ -1954,8 +1954,8 @@
           "proTeamId": 3,
           "positionId": 3,
           "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 12.48149366,
           "scoringPeriodId": 14
@@ -2002,8 +2002,8 @@
           "proTeamId": 30,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 9.48617534,
           "scoringPeriodId": 14
@@ -2180,8 +2180,8 @@
           "proTeamId": 30,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 14.76870035,
           "scoringPeriodId": 14
@@ -2204,8 +2204,8 @@
           "proTeamId": 3,
           "positionId": 1,
           "position": "QB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 0,
+          "slot": "QB",
           "points": null,
           "projection": 18.31996326,
           "scoringPeriodId": 14
@@ -2216,22 +2216,10 @@
           "proTeamId": 30,
           "positionId": 5,
           "position": "K",
-          "slotId": 17,
-          "slot": "K",
-          "points": null,
-          "projection": 13.32199013,
-          "scoringPeriodId": 14
-        },
-        {
-          "id": 4569559,
-          "name": "Devaughn Vele",
-          "proTeamId": 18,
-          "positionId": 3,
-          "position": "WR",
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 8.51816162,
+          "projection": 13.32199013,
           "scoringPeriodId": 14
         },
         {
@@ -2252,8 +2240,8 @@
           "proTeamId": 23,
           "positionId": 5,
           "position": "K",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 17,
+          "slot": "K",
           "points": null,
           "projection": 11.52855881,
           "scoringPeriodId": 14
@@ -2271,15 +2259,27 @@
           "scoringPeriodId": 14
         },
         {
-          "id": 3046439,
-          "name": "Hunter Henry",
-          "proTeamId": 17,
+          "id": 4429086,
+          "name": "Michael Mayer",
+          "proTeamId": 13,
           "positionId": 4,
           "position": "TE",
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 7.02700567,
+          "projection": 6.11629,
+          "scoringPeriodId": 14
+        },
+        {
+          "id": 4912274,
+          "name": "Sione Vaki",
+          "proTeamId": 8,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 2.58084235,
           "scoringPeriodId": 14
         }
       ]
@@ -5588,7 +5588,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 116.10692429,
           "awayPoints": 0.0,
-          "awayProjection": 137.90880078,
+          "awayProjection": 139.66663238,
           "awayRoster": [
             {
               "id": 4429795,
@@ -5668,8 +5668,8 @@
               "proTeamId": 30,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 14.76870035,
               "scoringPeriodId": 14
@@ -5692,8 +5692,8 @@
               "proTeamId": 3,
               "positionId": 1,
               "position": "QB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 0,
+              "slot": "QB",
               "points": null,
               "projection": 18.31996326,
               "scoringPeriodId": 14
@@ -5704,22 +5704,10 @@
               "proTeamId": 30,
               "positionId": 5,
               "position": "K",
-              "slotId": 17,
-              "slot": "K",
-              "points": null,
-              "projection": 13.32199013,
-              "scoringPeriodId": 14
-            },
-            {
-              "id": 4569559,
-              "name": "Devaughn Vele",
-              "proTeamId": 18,
-              "positionId": 3,
-              "position": "WR",
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 8.51816162,
+              "projection": 13.32199013,
               "scoringPeriodId": 14
             },
             {
@@ -5740,8 +5728,8 @@
               "proTeamId": 23,
               "positionId": 5,
               "position": "K",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 17,
+              "slot": "K",
               "points": null,
               "projection": 11.52855881,
               "scoringPeriodId": 14
@@ -5759,20 +5747,32 @@
               "scoringPeriodId": 14
             },
             {
-              "id": 3046439,
-              "name": "Hunter Henry",
-              "proTeamId": 17,
+              "id": 4429086,
+              "name": "Michael Mayer",
+              "proTeamId": 13,
               "positionId": 4,
               "position": "TE",
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 7.02700567,
+              "projection": 6.11629,
+              "scoringPeriodId": 14
+            },
+            {
+              "id": 4912274,
+              "name": "Sione Vaki",
+              "proTeamId": 8,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 2.58084235,
               "scoringPeriodId": 14
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 137.90880078
+          "awayLiveProjection": 139.66663238
         },
         {
           "id": 83,
@@ -5995,7 +5995,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 119.55602699,
           "awayPoints": 0.0,
-          "awayProjection": 129.54016147,
+          "awayProjection": 132.5354798,
           "awayRoster": [
             {
               "id": 4262921,
@@ -6003,8 +6003,8 @@
               "proTeamId": 16,
               "positionId": 3,
               "position": "WR",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 4,
+              "slot": "WR",
               "points": null,
               "projection": 19.69062701,
               "scoringPeriodId": 14
@@ -6039,8 +6039,8 @@
               "proTeamId": 3,
               "positionId": 3,
               "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 12.48149366,
               "scoringPeriodId": 14
@@ -6087,8 +6087,8 @@
               "proTeamId": 30,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 9.48617534,
               "scoringPeriodId": 14
@@ -6167,7 +6167,7 @@
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 129.54016147
+          "awayLiveProjection": 132.5354798
         },
         {
           "id": 84,
