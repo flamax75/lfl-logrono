@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-17T15:22:03.046111+00:00",
+  "updatedAt": "2026-12-17T19:49:03.891770+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -932,8 +932,8 @@
           "proTeamId": 27,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 0.0,
           "scoringPeriodId": 15
@@ -980,8 +980,8 @@
           "proTeamId": 7,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 11.99822239,
           "scoringPeriodId": 15
@@ -1020,18 +1020,6 @@
           "slot": "RB/WR",
           "points": null,
           "projection": 13.69164555,
-          "scoringPeriodId": 15
-        },
-        {
-          "id": 5082424,
-          "name": "Dominic Zvada",
-          "proTeamId": 19,
-          "positionId": 5,
-          "position": "K",
-          "slotId": 17,
-          "slot": "K",
-          "points": null,
-          "projection": 0.0,
           "scoringPeriodId": 15
         },
         {
@@ -1092,6 +1080,18 @@
           "slot": "BN",
           "points": null,
           "projection": 17.42724725,
+          "scoringPeriodId": 15
+        },
+        {
+          "id": 4571557,
+          "name": "Spencer Shrader",
+          "proTeamId": 11,
+          "positionId": 5,
+          "position": "K",
+          "slotId": 17,
+          "slot": "K",
+          "points": null,
+          "projection": 14.67073586,
           "scoringPeriodId": 15
         }
       ]
@@ -4981,7 +4981,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 15,
           "homePoints": 0.0,
-          "homeProjection": 95.85746816,
+          "homeProjection": 122.52642641,
           "homeRoster": [
             {
               "id": 4426515,
@@ -5025,8 +5025,8 @@
               "proTeamId": 27,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 0.0,
               "scoringPeriodId": 15
@@ -5073,8 +5073,8 @@
               "proTeamId": 7,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 11.99822239,
               "scoringPeriodId": 15
@@ -5113,18 +5113,6 @@
               "slot": "RB/WR",
               "points": null,
               "projection": 13.69164555,
-              "scoringPeriodId": 15
-            },
-            {
-              "id": 5082424,
-              "name": "Dominic Zvada",
-              "proTeamId": 19,
-              "positionId": 5,
-              "position": "K",
-              "slotId": 17,
-              "slot": "K",
-              "points": null,
-              "projection": 0.0,
               "scoringPeriodId": 15
             },
             {
@@ -5186,10 +5174,22 @@
               "points": null,
               "projection": 17.42724725,
               "scoringPeriodId": 15
+            },
+            {
+              "id": 4571557,
+              "name": "Spencer Shrader",
+              "proTeamId": 11,
+              "positionId": 5,
+              "position": "K",
+              "slotId": 17,
+              "slot": "K",
+              "points": null,
+              "projection": 14.67073586,
+              "scoringPeriodId": 15
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 95.85746816,
+          "homeLiveProjection": 122.52642641,
           "awayPoints": 0.0,
           "awayProjection": 132.3415305,
           "awayRoster": [
