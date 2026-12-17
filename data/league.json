@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-17T02:24:03.651210+00:00",
+  "updatedAt": "2026-12-17T08:40:03.642159+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -92,18 +92,6 @@
           "slot": "BN",
           "points": null,
           "projection": 18.52599259,
-          "scoringPeriodId": 15
-        },
-        {
-          "id": 4572680,
-          "name": "Tucker Kraft",
-          "proTeamId": 9,
-          "positionId": 4,
-          "position": "TE",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 0.0,
           "scoringPeriodId": 15
         },
         {
@@ -213,6 +201,18 @@
           "points": null,
           "projection": 6.45958448,
           "scoringPeriodId": 15
+        },
+        {
+          "id": 2573401,
+          "name": "Tyler Higbee",
+          "proTeamId": 14,
+          "positionId": 4,
+          "position": "TE",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 8.29976966,
+          "scoringPeriodId": 15
         }
       ]
     },
@@ -302,8 +302,8 @@
           "proTeamId": 29,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 16.56832938,
           "scoringPeriodId": 15
@@ -342,18 +342,6 @@
           "slot": "K",
           "points": null,
           "projection": 12.02892787,
-          "scoringPeriodId": 15
-        },
-        {
-          "id": -16003,
-          "name": "Bears D/ST",
-          "proTeamId": 3,
-          "positionId": 16,
-          "position": "D/ST",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 6.59211308,
           "scoringPeriodId": 15
         },
         {
@@ -414,6 +402,18 @@
           "slot": "BN",
           "points": null,
           "projection": 6.91697235,
+          "scoringPeriodId": 15
+        },
+        {
+          "id": 4429084,
+          "name": "Anthony Richardson Sr.",
+          "proTeamId": 11,
+          "positionId": 1,
+          "position": "QB",
+          "slotId": 0,
+          "slot": "QB",
+          "points": null,
+          "projection": 19.15423919,
           "scoringPeriodId": 15
         }
       ]
@@ -1348,8 +1348,8 @@
           "proTeamId": 6,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 15.31525989,
           "scoringPeriodId": 15
@@ -1360,8 +1360,8 @@
           "proTeamId": 6,
           "positionId": 3,
           "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 13.90510822,
           "scoringPeriodId": 15
@@ -1420,8 +1420,8 @@
           "proTeamId": 3,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 9.5290285,
           "scoringPeriodId": 15
@@ -1504,8 +1504,8 @@
           "proTeamId": 14,
           "positionId": 3,
           "position": "WR",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 10.60533857,
           "scoringPeriodId": 15
@@ -2307,15 +2307,15 @@
           "scoringPeriodId": 15
         },
         {
-          "id": 4832955,
-          "name": "Emmett Johnson",
-          "proTeamId": 12,
+          "id": 4430871,
+          "name": "Sean Tucker",
+          "proTeamId": 27,
           "positionId": 2,
           "position": "RB",
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 6.05178543,
+          "projection": 14.06301282,
           "scoringPeriodId": 15
         }
       ]
@@ -4447,18 +4447,6 @@
               "scoringPeriodId": 15
             },
             {
-              "id": 4572680,
-              "name": "Tucker Kraft",
-              "proTeamId": 9,
-              "positionId": 4,
-              "position": "TE",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 0.0,
-              "scoringPeriodId": 15
-            },
-            {
               "id": 2976212,
               "name": "Stefon Diggs",
               "proTeamId": 28,
@@ -4564,6 +4552,18 @@
               "slot": "BN",
               "points": null,
               "projection": 6.45958448,
+              "scoringPeriodId": 15
+            },
+            {
+              "id": 2573401,
+              "name": "Tyler Higbee",
+              "proTeamId": 14,
+              "positionId": 4,
+              "position": "TE",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 8.29976966,
               "scoringPeriodId": 15
             }
           ],
@@ -4784,7 +4784,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 113.62189259,
           "awayPoints": 0.0,
-          "awayProjection": 109.17960663,
+          "awayProjection": 111.76551644,
           "awayRoster": [
             {
               "id": 4426502,
@@ -4852,8 +4852,8 @@
               "proTeamId": 29,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 16.56832938,
               "scoringPeriodId": 15
@@ -4892,18 +4892,6 @@
               "slot": "K",
               "points": null,
               "projection": 12.02892787,
-              "scoringPeriodId": 15
-            },
-            {
-              "id": -16003,
-              "name": "Bears D/ST",
-              "proTeamId": 3,
-              "positionId": 16,
-              "position": "D/ST",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 6.59211308,
               "scoringPeriodId": 15
             },
             {
@@ -4965,10 +4953,22 @@
               "points": null,
               "projection": 6.91697235,
               "scoringPeriodId": 15
+            },
+            {
+              "id": 4429084,
+              "name": "Anthony Richardson Sr.",
+              "proTeamId": 11,
+              "positionId": 1,
+              "position": "QB",
+              "slotId": 0,
+              "slot": "QB",
+              "points": null,
+              "projection": 19.15423919,
+              "scoringPeriodId": 15
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 109.17960663
+          "awayLiveProjection": 111.76551644
         },
         {
           "id": 87,
@@ -5362,15 +5362,15 @@
               "scoringPeriodId": 15
             },
             {
-              "id": 4832955,
-              "name": "Emmett Johnson",
-              "proTeamId": 12,
+              "id": 4430871,
+              "name": "Sean Tucker",
+              "proTeamId": 27,
               "positionId": 2,
               "position": "RB",
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 6.05178543,
+              "projection": 14.06301282,
               "scoringPeriodId": 15
             }
           ],
@@ -5788,7 +5788,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 119.07980111,
           "awayPoints": 0.0,
-          "awayProjection": 117.80663358,
+          "awayProjection": 126.89263462,
           "awayRoster": [
             {
               "id": 4430878,
@@ -5808,8 +5808,8 @@
               "proTeamId": 6,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 15.31525989,
               "scoringPeriodId": 15
@@ -5820,8 +5820,8 @@
               "proTeamId": 6,
               "positionId": 3,
               "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 13.90510822,
               "scoringPeriodId": 15
@@ -5880,8 +5880,8 @@
               "proTeamId": 3,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 9.5290285,
               "scoringPeriodId": 15
@@ -5964,15 +5964,15 @@
               "proTeamId": 14,
               "positionId": 3,
               "position": "WR",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 10.60533857,
               "scoringPeriodId": 15
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 117.80663358
+          "awayLiveProjection": 126.89263462
         },
         {
           "id": 90,
