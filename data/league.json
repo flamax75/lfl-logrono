@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-17T23:08:53.787997+00:00",
+  "updatedAt": "2026-12-18T02:13:40.196615+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -150,7 +150,7 @@
           "position": "WR",
           "slotId": 20,
           "slot": "BN",
-          "points": null,
+          "points": 5.3,
           "projection": 14.19809922,
           "scoringPeriodId": 15
         },
@@ -328,7 +328,7 @@
           "position": "WR",
           "slotId": 20,
           "slot": "BN",
-          "points": null,
+          "points": 8.3,
           "projection": 14.33503484,
           "scoringPeriodId": 15
         },
@@ -458,7 +458,7 @@
           "position": "RB",
           "slotId": 3,
           "slot": "RB/WR",
-          "points": null,
+          "points": 0.9,
           "projection": 11.42152576,
           "scoringPeriodId": 15
         },
@@ -590,7 +590,7 @@
           "position": "WR",
           "slotId": 20,
           "slot": "BN",
-          "points": null,
+          "points": 1.5,
           "projection": 7.49707586,
           "scoringPeriodId": 15
         },
@@ -780,7 +780,7 @@
           "position": "RB",
           "slotId": 2,
           "slot": "RB",
-          "points": null,
+          "points": 7.2,
           "projection": 5.84372347,
           "scoringPeriodId": 15
         },
@@ -804,7 +804,7 @@
           "position": "WR",
           "slotId": 20,
           "slot": "BN",
-          "points": null,
+          "points": 0.0,
           "projection": 12.83100886,
           "scoringPeriodId": 15
         },
@@ -970,7 +970,7 @@
           "position": "QB",
           "slotId": 0,
           "slot": "QB",
-          "points": null,
+          "points": 16.24,
           "projection": 22.61990811,
           "scoringPeriodId": 15
         },
@@ -1006,7 +1006,7 @@
           "position": "WR",
           "slotId": 21,
           "slot": "IR",
-          "points": null,
+          "points": 0.0,
           "projection": 0.0,
           "scoringPeriodId": 15
         },
@@ -1256,7 +1256,7 @@
           "position": "D/ST",
           "slotId": 20,
           "slot": "BN",
-          "points": null,
+          "points": 5.0,
           "projection": 9.2170941,
           "scoringPeriodId": 15
         },
@@ -1470,7 +1470,7 @@
           "position": "K",
           "slotId": 17,
           "slot": "K",
-          "points": null,
+          "points": 1.0,
           "projection": 11.02011608,
           "scoringPeriodId": 15
         },
@@ -2016,7 +2016,7 @@
           "position": "TE",
           "slotId": 6,
           "slot": "TE",
-          "points": null,
+          "points": 10.4,
           "projection": 14.03688315,
           "scoringPeriodId": 15
         },
@@ -2348,7 +2348,7 @@
           "position": "RB",
           "slotId": 2,
           "slot": "RB",
-          "points": null,
+          "points": 20.8,
           "projection": 21.29297321,
           "scoringPeriodId": 15
         },
@@ -4502,7 +4502,7 @@
               "position": "WR",
               "slotId": 20,
               "slot": "BN",
-              "points": null,
+              "points": 5.3,
               "projection": 14.19809922,
               "scoringPeriodId": 15
             },
@@ -4585,8 +4585,8 @@
           "playoffTierType": "WINNERS_BRACKET",
           "homeChance": null,
           "rosterScoringPeriodId": 15,
-          "homePoints": 0.0,
-          "homeProjection": 113.60721264,
+          "homePoints": 20.8,
+          "homeProjection": 126.79497472,
           "homeRoster": [
             {
               "id": 3117251,
@@ -4596,7 +4596,7 @@
               "position": "RB",
               "slotId": 2,
               "slot": "RB",
-              "points": null,
+              "points": 20.8,
               "projection": 21.29297321,
               "scoringPeriodId": 15
             },
@@ -4781,8 +4781,8 @@
               "scoringPeriodId": 15
             }
           ],
-          "homeLivePoints": 0.0,
-          "homeLiveProjection": 113.60721264,
+          "homeLivePoints": 20.8,
+          "homeLiveProjection": 126.79497472,
           "awayPoints": 0.0,
           "awayProjection": 111.71985912,
           "awayRoster": [
@@ -4878,7 +4878,7 @@
               "position": "WR",
               "slotId": 20,
               "slot": "BN",
-              "points": null,
+              "points": 8.3,
               "projection": 14.33503484,
               "scoringPeriodId": 15
             },
@@ -4980,8 +4980,8 @@
           "playoffTierType": "WINNERS_BRACKET",
           "homeChance": null,
           "rosterScoringPeriodId": 15,
-          "homePoints": 0.0,
-          "homeProjection": 122.52924648,
+          "homePoints": 16.24,
+          "homeProjection": 130.68262933,
           "homeRoster": [
             {
               "id": 4426515,
@@ -5063,7 +5063,7 @@
               "position": "QB",
               "slotId": 0,
               "slot": "QB",
-              "points": null,
+              "points": 16.24,
               "projection": 22.61990811,
               "scoringPeriodId": 15
             },
@@ -5099,7 +5099,7 @@
               "position": "WR",
               "slotId": 21,
               "slot": "IR",
-              "points": null,
+              "points": 0.0,
               "projection": 0.0,
               "scoringPeriodId": 15
             },
@@ -5188,8 +5188,8 @@
               "scoringPeriodId": 15
             }
           ],
-          "homeLivePoints": 0.0,
-          "homeLiveProjection": 122.52924648,
+          "homeLivePoints": 16.24,
+          "homeLiveProjection": 130.68262933,
           "awayPoints": 0.0,
           "awayProjection": 132.34856874,
           "awayRoster": [
@@ -5589,8 +5589,8 @@
           "playoffTierType": "LOSERS_CONSOLATION_LADDER",
           "homeChance": null,
           "rosterScoringPeriodId": 15,
-          "homePoints": 0.0,
-          "homeProjection": 124.04929489,
+          "homePoints": 7.2,
+          "homeProjection": 129.16016375,
           "homeRoster": [
             {
               "id": 4362628,
@@ -5696,7 +5696,7 @@
               "position": "RB",
               "slotId": 2,
               "slot": "RB",
-              "points": null,
+              "points": 7.2,
               "projection": 5.84372347,
               "scoringPeriodId": 15
             },
@@ -5720,7 +5720,7 @@
               "position": "WR",
               "slotId": 20,
               "slot": "BN",
-              "points": null,
+              "points": 0.0,
               "projection": 12.83100886,
               "scoringPeriodId": 15
             },
@@ -5785,10 +5785,10 @@
               "scoringPeriodId": 15
             }
           ],
-          "homeLivePoints": 0.0,
-          "homeLiveProjection": 124.04929489,
-          "awayPoints": 0.0,
-          "awayProjection": 126.87690319,
+          "homeLivePoints": 7.2,
+          "homeLiveProjection": 129.16016375,
+          "awayPoints": 1.0,
+          "awayProjection": 123.93721169,
           "awayRoster": [
             {
               "id": 4430878,
@@ -5930,7 +5930,7 @@
               "position": "K",
               "slotId": 17,
               "slot": "K",
-              "points": null,
+              "points": 1.0,
               "projection": 11.02011608,
               "scoringPeriodId": 15
             },
@@ -5971,8 +5971,8 @@
               "scoringPeriodId": 15
             }
           ],
-          "awayLivePoints": 0.0,
-          "awayLiveProjection": 126.87690319
+          "awayLivePoints": 1.0,
+          "awayLiveProjection": 123.93721169
         },
         {
           "id": 90,
@@ -6127,7 +6127,7 @@
               "position": "D/ST",
               "slotId": 20,
               "slot": "BN",
-              "points": null,
+              "points": 5.0,
               "projection": 9.2170941,
               "scoringPeriodId": 15
             },
@@ -6182,8 +6182,8 @@
           ],
           "homeLivePoints": 0.0,
           "homeLiveProjection": 101.06597581,
-          "awayPoints": 0.0,
-          "awayProjection": 117.87114357,
+          "awayPoints": 10.4,
+          "awayProjection": 123.25295785,
           "awayRoster": [
             {
               "id": 4262921,
@@ -6253,7 +6253,7 @@
               "position": "TE",
               "slotId": 6,
               "slot": "TE",
-              "points": null,
+              "points": 10.4,
               "projection": 14.03688315,
               "scoringPeriodId": 15
             },
@@ -6354,8 +6354,8 @@
               "scoringPeriodId": 15
             }
           ],
-          "awayLivePoints": 0.0,
-          "awayLiveProjection": 117.87114357
+          "awayLivePoints": 10.4,
+          "awayLiveProjection": 123.25295785
         },
         {
           "id": 91,
@@ -6367,8 +6367,8 @@
           "playoffTierType": "LOSERS_CONSOLATION_LADDER",
           "homeChance": null,
           "rosterScoringPeriodId": 15,
-          "homePoints": 0.0,
-          "homeProjection": 106.06316028,
+          "homePoints": 0.9,
+          "homeProjection": 102.87996482,
           "homeRoster": [
             {
               "id": 4430807,
@@ -6390,7 +6390,7 @@
               "position": "RB",
               "slotId": 3,
               "slot": "RB/WR",
-              "points": null,
+              "points": 0.9,
               "projection": 11.42152576,
               "scoringPeriodId": 15
             },
@@ -6522,7 +6522,7 @@
               "position": "WR",
               "slotId": 20,
               "slot": "BN",
-              "points": null,
+              "points": 1.5,
               "projection": 7.49707586,
               "scoringPeriodId": 15
             },
@@ -6587,8 +6587,8 @@
               "scoringPeriodId": 15
             }
           ],
-          "homeLivePoints": 0.0,
-          "homeLiveProjection": 106.06316028,
+          "homeLivePoints": 0.9,
+          "homeLiveProjection": 102.87996482,
           "awayPoints": 0.0,
           "awayProjection": 111.20888233,
           "awayRoster": [
