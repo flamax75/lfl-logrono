@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-18T19:41:34.659967+00:00",
+  "updatedAt": "2026-12-18T23:05:08.175408+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -1740,8 +1740,8 @@
           "proTeamId": 21,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 8.25059929,
           "scoringPeriodId": 15
@@ -1920,8 +1920,8 @@
           "proTeamId": 5,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 12.31969215,
           "scoringPeriodId": 15
@@ -6590,7 +6590,7 @@
           "homeLivePoints": 7.6,
           "homeLiveProjection": 100.90210038,
           "awayPoints": 0.0,
-          "awayProjection": 111.04812277,
+          "awayProjection": 115.11721562,
           "awayRoster": [
             {
               "id": 3929630,
@@ -6598,8 +6598,8 @@
               "proTeamId": 21,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 8.25059929,
               "scoringPeriodId": 15
@@ -6778,15 +6778,15 @@
               "proTeamId": 5,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 12.31969215,
               "scoringPeriodId": 15
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 111.04812277
+          "awayLiveProjection": 115.11721562
         }
       ]
     }
