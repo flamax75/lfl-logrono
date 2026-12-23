@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-23T02:43:07.936877+00:00",
+  "updatedAt": "2026-12-23T09:07:38.894819+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -100,8 +100,8 @@
           "proTeamId": 28,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 10.31650887,
           "scoringPeriodId": 16
@@ -148,8 +148,8 @@
           "proTeamId": 25,
           "positionId": 3,
           "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 4,
+          "slot": "WR",
           "points": null,
           "projection": 12.51421248,
           "scoringPeriodId": 16
@@ -160,8 +160,8 @@
           "proTeamId": 5,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 14.37847835,
           "scoringPeriodId": 16
@@ -203,15 +203,15 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 2573401,
-          "name": "Tyler Higbee",
-          "proTeamId": 14,
-          "positionId": 4,
-          "position": "TE",
-          "slotId": 20,
-          "slot": "BN",
+          "id": 4038941,
+          "name": "Justin Herbert",
+          "proTeamId": 24,
+          "positionId": 1,
+          "position": "QB",
+          "slotId": 0,
+          "slot": "QB",
           "points": null,
-          "projection": 5.17433365,
+          "projection": 16.7815111,
           "scoringPeriodId": 16
         }
       ]
@@ -2050,8 +2050,8 @@
           "proTeamId": 14,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 10.19521819,
           "scoringPeriodId": 16
@@ -2062,8 +2062,8 @@
           "proTeamId": 8,
           "positionId": 1,
           "position": "QB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 0,
+          "slot": "QB",
           "points": null,
           "projection": 17.00652869,
           "scoringPeriodId": 16
@@ -2259,30 +2259,6 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 4711533,
-          "name": "Ollie Gordon II",
-          "proTeamId": 15,
-          "positionId": 2,
-          "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 13.19366992,
-          "scoringPeriodId": 16
-        },
-        {
-          "id": 17372,
-          "name": "Chris Boswell",
-          "proTeamId": 23,
-          "positionId": 5,
-          "position": "K",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 12.77838904,
-          "scoringPeriodId": 16
-        },
-        {
           "id": -16004,
           "name": "Bengals D/ST",
           "proTeamId": 4,
@@ -2316,6 +2292,30 @@
           "slot": "BN",
           "points": null,
           "projection": 9.44747279,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": 4429205,
+          "name": "Jordan Addison",
+          "proTeamId": 16,
+          "positionId": 3,
+          "position": "WR",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 11.26556394,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": 4597500,
+          "name": "Adonai Mitchell",
+          "proTeamId": 20,
+          "positionId": 3,
+          "position": "WR",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 8.40506409,
           "scoringPeriodId": 16
         }
       ]
@@ -4536,7 +4536,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 16,
           "homePoints": 0.0,
-          "homeProjection": 124.63620828,
+          "homeProjection": 129.23694464,
           "homeRoster": [
             {
               "id": 4379399,
@@ -4604,8 +4604,8 @@
               "proTeamId": 28,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 10.31650887,
               "scoringPeriodId": 16
@@ -4652,8 +4652,8 @@
               "proTeamId": 25,
               "positionId": 3,
               "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 4,
+              "slot": "WR",
               "points": null,
               "projection": 12.51421248,
               "scoringPeriodId": 16
@@ -4664,8 +4664,8 @@
               "proTeamId": 5,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 14.37847835,
               "scoringPeriodId": 16
@@ -4707,20 +4707,20 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 2573401,
-              "name": "Tyler Higbee",
-              "proTeamId": 14,
-              "positionId": 4,
-              "position": "TE",
-              "slotId": 20,
-              "slot": "BN",
+              "id": 4038941,
+              "name": "Justin Herbert",
+              "proTeamId": 24,
+              "positionId": 1,
+              "position": "QB",
+              "slotId": 0,
+              "slot": "QB",
               "points": null,
-              "projection": 5.17433365,
+              "projection": 16.7815111,
               "scoringPeriodId": 16
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 124.63620828,
+          "homeLiveProjection": 129.23694464,
           "awayPoints": 0.0,
           "awayProjection": 100.24785004,
           "awayRoster": [
@@ -5240,30 +5240,6 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 4711533,
-              "name": "Ollie Gordon II",
-              "proTeamId": 15,
-              "positionId": 2,
-              "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 13.19366992,
-              "scoringPeriodId": 16
-            },
-            {
-              "id": 17372,
-              "name": "Chris Boswell",
-              "proTeamId": 23,
-              "positionId": 5,
-              "position": "K",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 12.77838904,
-              "scoringPeriodId": 16
-            },
-            {
               "id": -16004,
               "name": "Bengals D/ST",
               "proTeamId": 4,
@@ -5297,6 +5273,30 @@
               "slot": "BN",
               "points": null,
               "projection": 9.44747279,
+              "scoringPeriodId": 16
+            },
+            {
+              "id": 4429205,
+              "name": "Jordan Addison",
+              "proTeamId": 16,
+              "positionId": 3,
+              "position": "WR",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 11.26556394,
+              "scoringPeriodId": 16
+            },
+            {
+              "id": 4597500,
+              "name": "Adonai Mitchell",
+              "proTeamId": 20,
+              "positionId": 3,
+              "position": "WR",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 8.40506409,
               "scoringPeriodId": 16
             }
           ],
@@ -5919,7 +5919,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 115.61451165,
           "awayPoints": 0.0,
-          "awayProjection": 118.13577547,
+          "awayProjection": 124.94708596,
           "awayRoster": [
             {
               "id": 4262921,
@@ -6023,8 +6023,8 @@
               "proTeamId": 14,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 10.19521819,
               "scoringPeriodId": 16
@@ -6035,8 +6035,8 @@
               "proTeamId": 8,
               "positionId": 1,
               "position": "QB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 0,
+              "slot": "QB",
               "points": null,
               "projection": 17.00652869,
               "scoringPeriodId": 16
@@ -6091,7 +6091,7 @@
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 118.13577547
+          "awayLiveProjection": 124.94708596
         },
         {
           "id": 96,
