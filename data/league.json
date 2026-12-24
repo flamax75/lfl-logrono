@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-24T01:41:47.960446+00:00",
+  "updatedAt": "2026-12-24T07:52:59.210543+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -107,18 +107,6 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 4688813,
-          "name": "Josh Downs",
-          "proTeamId": 12,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 8.40215225,
-          "scoringPeriodId": 16
-        },
-        {
           "id": 4241416,
           "name": "Chuba Hubbard",
           "proTeamId": 29,
@@ -131,25 +119,13 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 4361411,
-          "name": "Pat Freiermuth",
-          "proTeamId": 23,
-          "positionId": 4,
-          "position": "TE",
-          "slotId": 6,
-          "slot": "TE",
-          "points": null,
-          "projection": 7.33074001,
-          "scoringPeriodId": 16
-        },
-        {
           "id": 3126486,
           "name": "Deebo Samuel Sr.",
           "proTeamId": 25,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 12.51426451,
           "scoringPeriodId": 16
@@ -212,6 +188,30 @@
           "slot": "QB",
           "points": null,
           "projection": 16.77078361,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": 4699354,
+          "name": "Harrison Wallace III",
+          "proTeamId": 22,
+          "positionId": 3,
+          "position": "WR",
+          "slotId": 4,
+          "slot": "WR",
+          "points": null,
+          "projection": 10.11121867,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": 4686728,
+          "name": "Gunnar Helm",
+          "proTeamId": 10,
+          "positionId": 4,
+          "position": "TE",
+          "slotId": 6,
+          "slot": "TE",
+          "points": null,
+          "projection": 9.90808145,
           "scoringPeriodId": 16
         }
       ]
@@ -4536,7 +4536,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 16,
           "homePoints": 0.0,
-          "homeProjection": 129.2293803,
+          "homeProjection": 129.4036759,
           "homeRoster": [
             {
               "id": 4379399,
@@ -4611,18 +4611,6 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 4688813,
-              "name": "Josh Downs",
-              "proTeamId": 12,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 8.40215225,
-              "scoringPeriodId": 16
-            },
-            {
               "id": 4241416,
               "name": "Chuba Hubbard",
               "proTeamId": 29,
@@ -4635,25 +4623,13 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 4361411,
-              "name": "Pat Freiermuth",
-              "proTeamId": 23,
-              "positionId": 4,
-              "position": "TE",
-              "slotId": 6,
-              "slot": "TE",
-              "points": null,
-              "projection": 7.33074001,
-              "scoringPeriodId": 16
-            },
-            {
               "id": 3126486,
               "name": "Deebo Samuel Sr.",
               "proTeamId": 25,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 12.51426451,
               "scoringPeriodId": 16
@@ -4717,10 +4693,34 @@
               "points": null,
               "projection": 16.77078361,
               "scoringPeriodId": 16
+            },
+            {
+              "id": 4699354,
+              "name": "Harrison Wallace III",
+              "proTeamId": 22,
+              "positionId": 3,
+              "position": "WR",
+              "slotId": 4,
+              "slot": "WR",
+              "points": null,
+              "projection": 10.11121867,
+              "scoringPeriodId": 16
+            },
+            {
+              "id": 4686728,
+              "name": "Gunnar Helm",
+              "proTeamId": 10,
+              "positionId": 4,
+              "position": "TE",
+              "slotId": 6,
+              "slot": "TE",
+              "points": null,
+              "projection": 9.90808145,
+              "scoringPeriodId": 16
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 129.2293803,
+          "homeLiveProjection": 129.4036759,
           "awayPoints": 0.0,
           "awayProjection": 99.44392757,
           "awayRoster": [
