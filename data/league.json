@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-24T15:09:34.539513+00:00",
+  "updatedAt": "2026-12-24T20:37:22.911495+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -1740,8 +1740,8 @@
           "proTeamId": 21,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 21,
+          "slot": "IR",
           "points": null,
           "projection": 0.0,
           "scoringPeriodId": 16
@@ -1891,18 +1891,6 @@
           "scoringPeriodId": 16
         },
         {
-          "id": -16011,
-          "name": "Colts D/ST",
-          "proTeamId": 11,
-          "positionId": 16,
-          "position": "D/ST",
-          "slotId": 16,
-          "slot": "D/ST",
-          "points": null,
-          "projection": 6.1973383,
-          "scoringPeriodId": 16
-        },
-        {
           "id": 4869461,
           "name": "Trey Smack",
           "proTeamId": 9,
@@ -1924,6 +1912,30 @@
           "slot": "RB",
           "points": null,
           "projection": 0.44570002,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": -16029,
+          "name": "Panthers D/ST",
+          "proTeamId": 29,
+          "positionId": 16,
+          "position": "D/ST",
+          "slotId": 16,
+          "slot": "D/ST",
+          "points": null,
+          "projection": 7.46268207,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": 4429013,
+          "name": "Tank Bigsby",
+          "proTeamId": 21,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 11.41194618,
           "scoringPeriodId": 16
         }
       ]
@@ -2346,8 +2358,8 @@
           "proTeamId": 25,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 19.11585518,
           "scoringPeriodId": 16
@@ -2370,8 +2382,8 @@
           "proTeamId": 10,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 0.0,
           "scoringPeriodId": 16
@@ -2389,18 +2401,6 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 4360078,
-          "name": "Alec Pierce",
-          "proTeamId": 11,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 21,
-          "slot": "IR",
-          "points": null,
-          "projection": 0.0,
-          "scoringPeriodId": 16
-        },
-        {
           "id": 4575131,
           "name": "Jacory Croskey-Merritt",
           "proTeamId": 28,
@@ -2413,25 +2413,13 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 3055899,
-          "name": "Harrison Butker",
-          "proTeamId": 12,
-          "positionId": 5,
-          "position": "K",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 0.0,
-          "scoringPeriodId": 16
-        },
-        {
           "id": 4038441,
           "name": "Justice Hill",
           "proTeamId": 33,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 9.96462065,
           "scoringPeriodId": 16
@@ -2442,8 +2430,8 @@
           "proTeamId": 22,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 8.07273373,
           "scoringPeriodId": 16
@@ -2509,27 +2497,39 @@
           "scoringPeriodId": 16
         },
         {
-          "id": 4360698,
-          "name": "Joe Milton III",
-          "proTeamId": 21,
+          "id": 4240391,
+          "name": "Tommy DeVito",
+          "proTeamId": 17,
           "positionId": 1,
           "position": "QB",
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 0.0,
+          "projection": 15.90745148,
           "scoringPeriodId": 16
         },
         {
-          "id": -16020,
-          "name": "Jets D/ST",
-          "proTeamId": 20,
+          "id": 4431353,
+          "name": "Xavier Restrepo",
+          "proTeamId": 10,
+          "positionId": 3,
+          "position": "WR",
+          "slotId": 4,
+          "slot": "WR",
+          "points": null,
+          "projection": 10.9993572,
+          "scoringPeriodId": 16
+        },
+        {
+          "id": -16014,
+          "name": "Rams D/ST",
+          "proTeamId": 14,
           "positionId": 16,
           "position": "D/ST",
           "slotId": 16,
           "slot": "D/ST",
           "points": null,
-          "projection": 7.94868407,
+          "projection": 7.72855712,
           "scoringPeriodId": 16
         }
       ]
@@ -4722,7 +4722,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 129.36052804,
           "awayPoints": 0.0,
-          "awayProjection": 99.4590119,
+          "awayProjection": 112.13012906,
           "awayRoster": [
             {
               "id": 3117251,
@@ -4730,8 +4730,8 @@
               "proTeamId": 25,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 19.11585518,
               "scoringPeriodId": 16
@@ -4754,8 +4754,8 @@
               "proTeamId": 10,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 0.0,
               "scoringPeriodId": 16
@@ -4773,18 +4773,6 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 4360078,
-              "name": "Alec Pierce",
-              "proTeamId": 11,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 21,
-              "slot": "IR",
-              "points": null,
-              "projection": 0.0,
-              "scoringPeriodId": 16
-            },
-            {
               "id": 4575131,
               "name": "Jacory Croskey-Merritt",
               "proTeamId": 28,
@@ -4797,25 +4785,13 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 3055899,
-              "name": "Harrison Butker",
-              "proTeamId": 12,
-              "positionId": 5,
-              "position": "K",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 0.0,
-              "scoringPeriodId": 16
-            },
-            {
               "id": 4038441,
               "name": "Justice Hill",
               "proTeamId": 33,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 9.96462065,
               "scoringPeriodId": 16
@@ -4826,8 +4802,8 @@
               "proTeamId": 22,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 8.07273373,
               "scoringPeriodId": 16
@@ -4893,32 +4869,44 @@
               "scoringPeriodId": 16
             },
             {
-              "id": 4360698,
-              "name": "Joe Milton III",
-              "proTeamId": 21,
+              "id": 4240391,
+              "name": "Tommy DeVito",
+              "proTeamId": 17,
               "positionId": 1,
               "position": "QB",
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 0.0,
+              "projection": 15.90745148,
               "scoringPeriodId": 16
             },
             {
-              "id": -16020,
-              "name": "Jets D/ST",
-              "proTeamId": 20,
+              "id": 4431353,
+              "name": "Xavier Restrepo",
+              "proTeamId": 10,
+              "positionId": 3,
+              "position": "WR",
+              "slotId": 4,
+              "slot": "WR",
+              "points": null,
+              "projection": 10.9993572,
+              "scoringPeriodId": 16
+            },
+            {
+              "id": -16014,
+              "name": "Rams D/ST",
+              "proTeamId": 14,
               "positionId": 16,
               "position": "D/ST",
               "slotId": 16,
               "slot": "D/ST",
               "points": null,
-              "projection": 7.94868407,
+              "projection": 7.72855712,
               "scoringPeriodId": 16
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 99.4590119
+          "awayLiveProjection": 112.13012906
         },
         {
           "id": 93,
@@ -6290,7 +6278,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 107.08813298,
           "awayPoints": 0.0,
-          "awayProjection": 95.52391074,
+          "awayProjection": 96.78925451,
           "awayRoster": [
             {
               "id": 3929630,
@@ -6298,8 +6286,8 @@
               "proTeamId": 21,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 21,
+              "slot": "IR",
               "points": null,
               "projection": 0.0,
               "scoringPeriodId": 16
@@ -6449,18 +6437,6 @@
               "scoringPeriodId": 16
             },
             {
-              "id": -16011,
-              "name": "Colts D/ST",
-              "proTeamId": 11,
-              "positionId": 16,
-              "position": "D/ST",
-              "slotId": 16,
-              "slot": "D/ST",
-              "points": null,
-              "projection": 6.1973383,
-              "scoringPeriodId": 16
-            },
-            {
               "id": 4869461,
               "name": "Trey Smack",
               "proTeamId": 9,
@@ -6483,10 +6459,34 @@
               "points": null,
               "projection": 0.44570002,
               "scoringPeriodId": 16
+            },
+            {
+              "id": -16029,
+              "name": "Panthers D/ST",
+              "proTeamId": 29,
+              "positionId": 16,
+              "position": "D/ST",
+              "slotId": 16,
+              "slot": "D/ST",
+              "points": null,
+              "projection": 7.46268207,
+              "scoringPeriodId": 16
+            },
+            {
+              "id": 4429013,
+              "name": "Tank Bigsby",
+              "proTeamId": 21,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 11.41194618,
+              "scoringPeriodId": 16
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 95.52391074
+          "awayLiveProjection": 96.78925451
         },
         {
           "id": 97,
