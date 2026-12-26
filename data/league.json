@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-26T16:35:00.300885+00:00",
+  "updatedAt": "2026-12-26T20:22:05.045269+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -6499,7 +6499,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 16,
           "homePoints": 0.0,
-          "homeProjection": 103.69333768,
+          "homeProjection": 88.77823948,
           "homeRoster": [
             {
               "id": 4374302,
@@ -6695,7 +6695,7 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 103.69333768,
+          "homeLiveProjection": 88.77823948,
           "awayPoints": 18.3,
           "awayProjection": 111.37663037,
           "awayRoster": [
