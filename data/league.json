@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-30T10:04:20.410643+00:00",
+  "updatedAt": "2026-12-30T17:37:12.737208+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -369,42 +369,6 @@
           "scoringPeriodId": 17
         },
         {
-          "id": 4429084,
-          "name": "Anthony Richardson Sr.",
-          "proTeamId": 11,
-          "positionId": 1,
-          "position": "QB",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 14.41594869,
-          "scoringPeriodId": 17
-        },
-        {
-          "id": 4568024,
-          "name": "Josh Williams",
-          "proTeamId": 27,
-          "positionId": 2,
-          "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 5.52507101,
-          "scoringPeriodId": 17
-        },
-        {
-          "id": 4372780,
-          "name": "Tommy Tremble",
-          "proTeamId": 29,
-          "positionId": 4,
-          "position": "TE",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 6.13077807,
-          "scoringPeriodId": 17
-        },
-        {
           "id": -16007,
           "name": "Broncos D/ST",
           "proTeamId": 7,
@@ -414,6 +378,42 @@
           "slot": "D/ST",
           "points": null,
           "projection": 7.66455424,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": 4870808,
+          "name": "Jeremiyah Love",
+          "proTeamId": 22,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 13.10193279,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": 4711533,
+          "name": "Ollie Gordon II",
+          "proTeamId": 15,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 13.03624035,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": 4569682,
+          "name": "Audric Estime",
+          "proTeamId": 18,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 10.42611049,
           "scoringPeriodId": 17
         }
       ]
@@ -2358,8 +2358,8 @@
           "proTeamId": 25,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 21.68547786,
           "scoringPeriodId": 17
@@ -2406,8 +2406,8 @@
           "proTeamId": 28,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 9.38569094,
           "scoringPeriodId": 17
@@ -4675,8 +4675,8 @@
               "proTeamId": 25,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 21.68547786,
               "scoringPeriodId": 17
@@ -4723,8 +4723,8 @@
               "proTeamId": 28,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 9.38569094,
               "scoringPeriodId": 17
@@ -5778,42 +5778,6 @@
               "scoringPeriodId": 17
             },
             {
-              "id": 4429084,
-              "name": "Anthony Richardson Sr.",
-              "proTeamId": 11,
-              "positionId": 1,
-              "position": "QB",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 14.41594869,
-              "scoringPeriodId": 17
-            },
-            {
-              "id": 4568024,
-              "name": "Josh Williams",
-              "proTeamId": 27,
-              "positionId": 2,
-              "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 5.52507101,
-              "scoringPeriodId": 17
-            },
-            {
-              "id": 4372780,
-              "name": "Tommy Tremble",
-              "proTeamId": 29,
-              "positionId": 4,
-              "position": "TE",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 6.13077807,
-              "scoringPeriodId": 17
-            },
-            {
               "id": -16007,
               "name": "Broncos D/ST",
               "proTeamId": 7,
@@ -5823,6 +5787,42 @@
               "slot": "D/ST",
               "points": null,
               "projection": 7.66455424,
+              "scoringPeriodId": 17
+            },
+            {
+              "id": 4870808,
+              "name": "Jeremiyah Love",
+              "proTeamId": 22,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 13.10193279,
+              "scoringPeriodId": 17
+            },
+            {
+              "id": 4711533,
+              "name": "Ollie Gordon II",
+              "proTeamId": 15,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 13.03624035,
+              "scoringPeriodId": 17
+            },
+            {
+              "id": 4569682,
+              "name": "Audric Estime",
+              "proTeamId": 18,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 10.42611049,
               "scoringPeriodId": 17
             }
           ],
