@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-30T02:54:00.451888+00:00",
+  "updatedAt": "2026-12-30T10:04:20.410643+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -43,7 +43,7 @@
           "slotId": 3,
           "slot": "RB/WR",
           "points": null,
-          "projection": 16.83272426,
+          "projection": 16.83304995,
           "scoringPeriodId": 17
         },
         {
@@ -55,7 +55,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 12.49419689,
+          "projection": 12.49429249,
           "scoringPeriodId": 17
         },
         {
@@ -67,7 +67,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 21.10842771,
+          "projection": 21.11259049,
           "scoringPeriodId": 17
         },
         {
@@ -91,7 +91,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 12.75858172,
+          "projection": 12.76501665,
           "scoringPeriodId": 17
         },
         {
@@ -103,7 +103,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 9.0977228,
+          "projection": 9.09981332,
           "scoringPeriodId": 17
         },
         {
@@ -136,8 +136,8 @@
           "proTeamId": 5,
           "positionId": 1,
           "position": "QB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 0,
+          "slot": "QB",
           "points": null,
           "projection": 15.71105429,
           "scoringPeriodId": 17
@@ -160,8 +160,8 @@
           "proTeamId": 13,
           "positionId": 16,
           "position": "D/ST",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 16,
+          "slot": "D/ST",
           "points": null,
           "projection": 8.16650327,
           "scoringPeriodId": 17
@@ -172,10 +172,10 @@
           "proTeamId": 34,
           "positionId": 16,
           "position": "D/ST",
-          "slotId": 16,
-          "slot": "D/ST",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
-          "projection": 6.61286301,
+          "projection": 6.63577182,
           "scoringPeriodId": 17
         },
         {
@@ -184,8 +184,8 @@
           "proTeamId": 24,
           "positionId": 1,
           "position": "QB",
-          "slotId": 0,
-          "slot": "QB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 11.89850075,
           "scoringPeriodId": 17
@@ -211,7 +211,7 @@
           "slotId": 6,
           "slot": "TE",
           "points": null,
-          "projection": 6.27245422,
+          "projection": 6.28653925,
           "scoringPeriodId": 17
         }
       ]
@@ -269,7 +269,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.8561182,
+          "projection": 14.85314073,
           "scoringPeriodId": 17
         },
         {
@@ -362,22 +362,10 @@
           "proTeamId": 30,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 6.76544121,
-          "scoringPeriodId": 17
-        },
-        {
-          "id": -16027,
-          "name": "Buccaneers D/ST",
-          "proTeamId": 27,
-          "positionId": 16,
-          "position": "D/ST",
-          "slotId": 16,
-          "slot": "D/ST",
-          "points": null,
-          "projection": 6.83026786,
           "scoringPeriodId": 17
         },
         {
@@ -398,8 +386,8 @@
           "proTeamId": 27,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 5.52507101,
           "scoringPeriodId": 17
@@ -414,6 +402,18 @@
           "slot": "BN",
           "points": null,
           "projection": 6.13077807,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": -16007,
+          "name": "Broncos D/ST",
+          "proTeamId": 7,
+          "positionId": 16,
+          "position": "D/ST",
+          "slotId": 16,
+          "slot": "D/ST",
+          "points": null,
+          "projection": 7.66455424,
           "scoringPeriodId": 17
         }
       ]
@@ -447,7 +447,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 17.9016215,
+          "projection": 17.90164006,
           "scoringPeriodId": 17
         },
         {
@@ -495,7 +495,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.33583561,
+          "projection": 14.33720527,
           "scoringPeriodId": 17
         },
         {
@@ -531,7 +531,7 @@
           "slotId": 6,
           "slot": "TE",
           "points": null,
-          "projection": 13.82122608,
+          "projection": 13.82937199,
           "scoringPeriodId": 17
         },
         {
@@ -555,7 +555,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 4.72585505,
+          "projection": 4.72826073,
           "scoringPeriodId": 17
         },
         {
@@ -591,7 +591,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 6.62901376,
+          "projection": 6.62900923,
           "scoringPeriodId": 17
         },
         {
@@ -685,7 +685,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 20.85286155,
+          "projection": 20.84870937,
           "scoringPeriodId": 17
         },
         {
@@ -769,7 +769,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 6.51817586,
+          "projection": 6.51878903,
           "scoringPeriodId": 17
         },
         {
@@ -793,7 +793,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 6.85288497,
+          "projection": 6.86795212,
           "scoringPeriodId": 17
         },
         {
@@ -923,7 +923,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 10.51572365,
+          "projection": 10.52203033,
           "scoringPeriodId": 17
         },
         {
@@ -947,7 +947,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 15.86660796,
+          "projection": 15.87794027,
           "scoringPeriodId": 17
         },
         {
@@ -959,7 +959,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 6.57427315,
+          "projection": 6.58176303,
           "scoringPeriodId": 17
         },
         {
@@ -983,7 +983,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 13.68642925,
+          "projection": 13.68641431,
           "scoringPeriodId": 17
         },
         {
@@ -995,7 +995,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 13.36724736,
+          "projection": 13.36861289,
           "scoringPeriodId": 17
         },
         {
@@ -1043,7 +1043,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 7.8695544,
+          "projection": 8.46954377,
           "scoringPeriodId": 17
         },
         {
@@ -1137,7 +1137,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 12.90773226,
+          "projection": 12.90603426,
           "scoringPeriodId": 17
         },
         {
@@ -1149,7 +1149,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.8833083,
+          "projection": 14.88317542,
           "scoringPeriodId": 17
         },
         {
@@ -1173,7 +1173,7 @@
           "slotId": 0,
           "slot": "QB",
           "points": null,
-          "projection": 20.81795539,
+          "projection": 20.81742602,
           "scoringPeriodId": 17
         },
         {
@@ -1197,7 +1197,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 7.65920287,
+          "projection": 8.10075182,
           "scoringPeriodId": 17
         },
         {
@@ -1233,7 +1233,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 12.16887049,
+          "projection": 12.16877223,
           "scoringPeriodId": 17
         },
         {
@@ -1269,7 +1269,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 5.8296278,
+          "projection": 5.82957313,
           "scoringPeriodId": 17
         },
         {
@@ -1387,7 +1387,7 @@
           "slotId": 0,
           "slot": "QB",
           "points": null,
-          "projection": 20.0880898,
+          "projection": 20.07632045,
           "scoringPeriodId": 17
         },
         {
@@ -1483,7 +1483,7 @@
           "slotId": 6,
           "slot": "TE",
           "points": null,
-          "projection": 6.61811995,
+          "projection": 6.61707017,
           "scoringPeriodId": 17
         },
         {
@@ -1553,7 +1553,7 @@
           "slotId": 0,
           "slot": "QB",
           "points": null,
-          "projection": 22.92987623,
+          "projection": 22.93354455,
           "scoringPeriodId": 17
         },
         {
@@ -1649,7 +1649,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 16.37976767,
+          "projection": 16.38746978,
           "scoringPeriodId": 17
         },
         {
@@ -1661,7 +1661,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 8.9439341,
+          "projection": 8.9448476,
           "scoringPeriodId": 17
         },
         {
@@ -1709,7 +1709,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 5.10333914,
+          "projection": 5.10452157,
           "scoringPeriodId": 17
         }
       ]
@@ -1767,7 +1767,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.21583746,
+          "projection": 14.213048,
           "scoringPeriodId": 17
         },
         {
@@ -1819,18 +1819,6 @@
           "scoringPeriodId": 17
         },
         {
-          "id": 2576925,
-          "name": "Darren Waller",
-          "proTeamId": 29,
-          "positionId": 4,
-          "position": "TE",
-          "slotId": 20,
-          "slot": "BN",
-          "points": null,
-          "projection": 6.16542526,
-          "scoringPeriodId": 17
-        },
-        {
           "id": 4035538,
           "name": "David Montgomery",
           "proTeamId": 34,
@@ -1863,7 +1851,7 @@
           "slotId": 0,
           "slot": "QB",
           "points": null,
-          "projection": 16.36672635,
+          "projection": 16.364887,
           "scoringPeriodId": 17
         },
         {
@@ -1935,7 +1923,19 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 5.25221258,
+          "projection": 5.254189,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": 4431487,
+          "name": "Savion Williams",
+          "proTeamId": 9,
+          "positionId": 3,
+          "position": "WR",
+          "slotId": 20,
+          "slot": "BN",
+          "points": null,
+          "projection": 10.19793032,
           "scoringPeriodId": 17
         }
       ]
@@ -1981,7 +1981,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.92524756,
+          "projection": 14.41993098,
           "scoringPeriodId": 17
         },
         {
@@ -2171,7 +2171,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 19.23814634,
+          "projection": 19.2913913,
           "scoringPeriodId": 17
         },
         {
@@ -2183,7 +2183,7 @@
           "slotId": 6,
           "slot": "TE",
           "points": null,
-          "projection": 16.66576921,
+          "projection": 17.37330211,
           "scoringPeriodId": 17
         },
         {
@@ -2219,7 +2219,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 14.57713757,
+          "projection": 14.57401323,
           "scoringPeriodId": 17
         },
         {
@@ -2243,7 +2243,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 15.12259954,
+          "projection": 15.12138168,
           "scoringPeriodId": 17
         },
         {
@@ -2279,7 +2279,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 8.20883337,
+          "projection": 8.20886949,
           "scoringPeriodId": 17
         },
         {
@@ -2307,18 +2307,6 @@
           "scoringPeriodId": 17
         },
         {
-          "id": 4249087,
-          "name": "Matt Gay",
-          "proTeamId": 13,
-          "positionId": 5,
-          "position": "K",
-          "slotId": 17,
-          "slot": "K",
-          "points": null,
-          "projection": 13.77900506,
-          "scoringPeriodId": 17
-        },
-        {
           "id": -16018,
           "name": "Saints D/ST",
           "proTeamId": 18,
@@ -2328,6 +2316,18 @@
           "slot": "D/ST",
           "points": null,
           "projection": 7.4779704,
+          "scoringPeriodId": 17
+        },
+        {
+          "id": 4686361,
+          "name": "Cam Little",
+          "proTeamId": 30,
+          "positionId": 5,
+          "position": "K",
+          "slotId": 17,
+          "slot": "K",
+          "points": null,
+          "projection": 14.09469601,
           "scoringPeriodId": 17
         }
       ]
@@ -2385,7 +2385,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 15.13982094,
+          "projection": 14.60116549,
           "scoringPeriodId": 17
         },
         {
@@ -2409,7 +2409,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 9.38513557,
+          "projection": 9.38569094,
           "scoringPeriodId": 17
         },
         {
@@ -2421,7 +2421,7 @@
           "slotId": 2,
           "slot": "RB",
           "points": null,
-          "projection": 12.48053479,
+          "projection": 12.48058146,
           "scoringPeriodId": 17
         },
         {
@@ -2481,7 +2481,7 @@
           "slotId": 20,
           "slot": "BN",
           "points": null,
-          "projection": 10.70033581,
+          "projection": 10.70280534,
           "scoringPeriodId": 17
         },
         {
@@ -2517,7 +2517,7 @@
           "slotId": 4,
           "slot": "WR",
           "points": null,
-          "projection": 8.32290015,
+          "projection": 8.34340174,
           "scoringPeriodId": 17
         },
         {
@@ -4667,7 +4667,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 114.33489512,
+          "homeProjection": 114.35599875,
           "homeRoster": [
             {
               "id": 3117251,
@@ -4702,7 +4702,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 15.13982094,
+              "projection": 14.60116549,
               "scoringPeriodId": 17
             },
             {
@@ -4726,7 +4726,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 9.38513557,
+              "projection": 9.38569094,
               "scoringPeriodId": 17
             },
             {
@@ -4738,7 +4738,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 12.48053479,
+              "projection": 12.48058146,
               "scoringPeriodId": 17
             },
             {
@@ -4798,7 +4798,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 10.70033581,
+              "projection": 10.70280534,
               "scoringPeriodId": 17
             },
             {
@@ -4834,7 +4834,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 8.32290015,
+              "projection": 8.34340174,
               "scoringPeriodId": 17
             },
             {
@@ -4851,9 +4851,9 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 114.33489512,
+          "homeLiveProjection": 114.35599875,
           "awayPoints": 0.0,
-          "awayProjection": 141.78299343,
+          "awayProjection": 142.85633791,
           "awayRoster": [
             {
               "id": 4429795,
@@ -4876,7 +4876,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 19.23814634,
+              "projection": 19.2913913,
               "scoringPeriodId": 17
             },
             {
@@ -4888,7 +4888,7 @@
               "slotId": 6,
               "slot": "TE",
               "points": null,
-              "projection": 16.66576921,
+              "projection": 17.37330211,
               "scoringPeriodId": 17
             },
             {
@@ -4924,7 +4924,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.57713757,
+              "projection": 14.57401323,
               "scoringPeriodId": 17
             },
             {
@@ -4948,7 +4948,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 15.12259954,
+              "projection": 15.12138168,
               "scoringPeriodId": 17
             },
             {
@@ -4984,7 +4984,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 8.20883337,
+              "projection": 8.20886949,
               "scoringPeriodId": 17
             },
             {
@@ -5012,18 +5012,6 @@
               "scoringPeriodId": 17
             },
             {
-              "id": 4249087,
-              "name": "Matt Gay",
-              "proTeamId": 13,
-              "positionId": 5,
-              "position": "K",
-              "slotId": 17,
-              "slot": "K",
-              "points": null,
-              "projection": 13.77900506,
-              "scoringPeriodId": 17
-            },
-            {
               "id": -16018,
               "name": "Saints D/ST",
               "proTeamId": 18,
@@ -5034,10 +5022,22 @@
               "points": null,
               "projection": 7.4779704,
               "scoringPeriodId": 17
+            },
+            {
+              "id": 4686361,
+              "name": "Cam Little",
+              "proTeamId": 30,
+              "positionId": 5,
+              "position": "K",
+              "slotId": 17,
+              "slot": "K",
+              "points": null,
+              "projection": 14.09469601,
+              "scoringPeriodId": 17
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 141.78299343
+          "awayLiveProjection": 142.85633791
         },
         {
           "id": 99,
@@ -5050,7 +5050,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 123.93953161,
+          "homeProjection": 129.32429889,
           "homeRoster": [
             {
               "id": 4379399,
@@ -5061,7 +5061,7 @@
               "slotId": 3,
               "slot": "RB/WR",
               "points": null,
-              "projection": 16.83272426,
+              "projection": 16.83304995,
               "scoringPeriodId": 17
             },
             {
@@ -5073,7 +5073,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 12.49419689,
+              "projection": 12.49429249,
               "scoringPeriodId": 17
             },
             {
@@ -5085,7 +5085,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 21.10842771,
+              "projection": 21.11259049,
               "scoringPeriodId": 17
             },
             {
@@ -5109,7 +5109,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 12.75858172,
+              "projection": 12.76501665,
               "scoringPeriodId": 17
             },
             {
@@ -5121,7 +5121,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 9.0977228,
+              "projection": 9.09981332,
               "scoringPeriodId": 17
             },
             {
@@ -5154,8 +5154,8 @@
               "proTeamId": 5,
               "positionId": 1,
               "position": "QB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 0,
+              "slot": "QB",
               "points": null,
               "projection": 15.71105429,
               "scoringPeriodId": 17
@@ -5178,8 +5178,8 @@
               "proTeamId": 13,
               "positionId": 16,
               "position": "D/ST",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 16,
+              "slot": "D/ST",
               "points": null,
               "projection": 8.16650327,
               "scoringPeriodId": 17
@@ -5190,10 +5190,10 @@
               "proTeamId": 34,
               "positionId": 16,
               "position": "D/ST",
-              "slotId": 16,
-              "slot": "D/ST",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
-              "projection": 6.61286301,
+              "projection": 6.63577182,
               "scoringPeriodId": 17
             },
             {
@@ -5202,8 +5202,8 @@
               "proTeamId": 24,
               "positionId": 1,
               "position": "QB",
-              "slotId": 0,
-              "slot": "QB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 11.89850075,
               "scoringPeriodId": 17
@@ -5229,14 +5229,14 @@
               "slotId": 6,
               "slot": "TE",
               "points": null,
-              "projection": 6.27245422,
+              "projection": 6.28653925,
               "scoringPeriodId": 17
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 123.93953161,
+          "homeLiveProjection": 129.32429889,
           "awayPoints": 0.0,
-          "awayProjection": 133.23688806,
+          "awayProjection": 133.24055638,
           "awayRoster": [
             {
               "id": 4241389,
@@ -5259,7 +5259,7 @@
               "slotId": 0,
               "slot": "QB",
               "points": null,
-              "projection": 22.92987623,
+              "projection": 22.93354455,
               "scoringPeriodId": 17
             },
             {
@@ -5355,7 +5355,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 16.37976767,
+              "projection": 16.38746978,
               "scoringPeriodId": 17
             },
             {
@@ -5367,7 +5367,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 8.9439341,
+              "projection": 8.9448476,
               "scoringPeriodId": 17
             },
             {
@@ -5415,12 +5415,12 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 5.10333914,
+              "projection": 5.10452157,
               "scoringPeriodId": 17
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 133.23688806
+          "awayLiveProjection": 133.24055638
         },
         {
           "id": 100,
@@ -5433,7 +5433,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 114.70258326,
+          "homeProjection": 114.7202073,
           "homeRoster": [
             {
               "id": 4426515,
@@ -5468,7 +5468,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 10.51572365,
+              "projection": 10.52203033,
               "scoringPeriodId": 17
             },
             {
@@ -5492,7 +5492,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 15.86660796,
+              "projection": 15.87794027,
               "scoringPeriodId": 17
             },
             {
@@ -5504,7 +5504,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 6.57427315,
+              "projection": 6.58176303,
               "scoringPeriodId": 17
             },
             {
@@ -5528,7 +5528,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 13.68642925,
+              "projection": 13.68641431,
               "scoringPeriodId": 17
             },
             {
@@ -5540,7 +5540,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 13.36724736,
+              "projection": 13.36861289,
               "scoringPeriodId": 17
             },
             {
@@ -5588,7 +5588,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 7.8695544,
+              "projection": 8.46954377,
               "scoringPeriodId": 17
             },
             {
@@ -5641,9 +5641,9 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 114.70258326,
+          "homeLiveProjection": 114.7202073,
           "awayPoints": 0.0,
-          "awayProjection": 103.29837713,
+          "awayProjection": 105.37005624,
           "awayRoster": [
             {
               "id": 4426502,
@@ -5678,7 +5678,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.8561182,
+              "projection": 14.85314073,
               "scoringPeriodId": 17
             },
             {
@@ -5771,22 +5771,10 @@
               "proTeamId": 30,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 6.76544121,
-              "scoringPeriodId": 17
-            },
-            {
-              "id": -16027,
-              "name": "Buccaneers D/ST",
-              "proTeamId": 27,
-              "positionId": 16,
-              "position": "D/ST",
-              "slotId": 16,
-              "slot": "D/ST",
-              "points": null,
-              "projection": 6.83026786,
               "scoringPeriodId": 17
             },
             {
@@ -5807,8 +5795,8 @@
               "proTeamId": 27,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 5.52507101,
               "scoringPeriodId": 17
@@ -5824,10 +5812,22 @@
               "points": null,
               "projection": 6.13077807,
               "scoringPeriodId": 17
+            },
+            {
+              "id": -16007,
+              "name": "Broncos D/ST",
+              "proTeamId": 7,
+              "positionId": 16,
+              "position": "D/ST",
+              "slotId": 16,
+              "slot": "D/ST",
+              "points": null,
+              "projection": 7.66455424,
+              "scoringPeriodId": 17
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 103.29837713
+          "awayLiveProjection": 105.37005624
         },
         {
           "id": 101,
@@ -5840,7 +5840,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 119.78082344,
+          "homeProjection": 119.77667126,
           "homeRoster": [
             {
               "id": 4362628,
@@ -5851,7 +5851,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 20.85286155,
+              "projection": 20.84870937,
               "scoringPeriodId": 17
             },
             {
@@ -5935,7 +5935,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 6.51817586,
+              "projection": 6.51878903,
               "scoringPeriodId": 17
             },
             {
@@ -5959,7 +5959,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 6.85288497,
+              "projection": 6.86795212,
               "scoringPeriodId": 17
             },
             {
@@ -6036,9 +6036,9 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 119.78082344,
+          "homeLiveProjection": 119.77667126,
           "awayPoints": 0.0,
-          "awayProjection": 121.62582526,
+          "awayProjection": 121.61300614,
           "awayRoster": [
             {
               "id": 4430878,
@@ -6097,7 +6097,7 @@
               "slotId": 0,
               "slot": "QB",
               "points": null,
-              "projection": 20.0880898,
+              "projection": 20.07632045,
               "scoringPeriodId": 17
             },
             {
@@ -6193,7 +6193,7 @@
               "slotId": 6,
               "slot": "TE",
               "points": null,
-              "projection": 6.61811995,
+              "projection": 6.61707017,
               "scoringPeriodId": 17
             },
             {
@@ -6222,7 +6222,7 @@
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 121.62582526
+          "awayLiveProjection": 121.61300614
         },
         {
           "id": 102,
@@ -6235,7 +6235,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 105.68601069,
+          "homeProjection": 105.68355218,
           "homeRoster": [
             {
               "id": 4374302,
@@ -6258,7 +6258,7 @@
               "slotId": 2,
               "slot": "RB",
               "points": null,
-              "projection": 12.90773226,
+              "projection": 12.90603426,
               "scoringPeriodId": 17
             },
             {
@@ -6270,7 +6270,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.8833083,
+              "projection": 14.88317542,
               "scoringPeriodId": 17
             },
             {
@@ -6294,7 +6294,7 @@
               "slotId": 0,
               "slot": "QB",
               "points": null,
-              "projection": 20.81795539,
+              "projection": 20.81742602,
               "scoringPeriodId": 17
             },
             {
@@ -6318,7 +6318,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 7.65920287,
+              "projection": 8.10075182,
               "scoringPeriodId": 17
             },
             {
@@ -6354,7 +6354,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 12.16887049,
+              "projection": 12.16877223,
               "scoringPeriodId": 17
             },
             {
@@ -6390,7 +6390,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 5.8296278,
+              "projection": 5.82957313,
               "scoringPeriodId": 17
             },
             {
@@ -6431,9 +6431,9 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 105.68601069,
+          "homeLiveProjection": 105.68355218,
           "awayPoints": 0.0,
-          "awayProjection": 121.34971659,
+          "awayProjection": 120.84440001,
           "awayRoster": [
             {
               "id": 4262921,
@@ -6456,7 +6456,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.92524756,
+              "projection": 14.41993098,
               "scoringPeriodId": 17
             },
             {
@@ -6605,7 +6605,7 @@
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 121.34971659
+          "awayLiveProjection": 120.84440001
         },
         {
           "id": 103,
@@ -6618,7 +6618,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 0.0,
-          "homeProjection": 103.37999545,
+          "homeProjection": 103.38950649,
           "homeRoster": [
             {
               "id": 4430807,
@@ -6629,7 +6629,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 17.9016215,
+              "projection": 17.90164006,
               "scoringPeriodId": 17
             },
             {
@@ -6677,7 +6677,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.33583561,
+              "projection": 14.33720527,
               "scoringPeriodId": 17
             },
             {
@@ -6713,7 +6713,7 @@
               "slotId": 6,
               "slot": "TE",
               "points": null,
-              "projection": 13.82122608,
+              "projection": 13.82937199,
               "scoringPeriodId": 17
             },
             {
@@ -6737,7 +6737,7 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 4.72585505,
+              "projection": 4.72826073,
               "scoringPeriodId": 17
             },
             {
@@ -6773,7 +6773,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 6.62901376,
+              "projection": 6.62900923,
               "scoringPeriodId": 17
             },
             {
@@ -6838,9 +6838,9 @@
             }
           ],
           "homeLivePoints": 0.0,
-          "homeLiveProjection": 103.37999545,
+          "homeLiveProjection": 103.38950649,
           "awayPoints": 0.0,
-          "awayProjection": 103.094553,
+          "awayProjection": 103.0899242,
           "awayRoster": [
             {
               "id": 3929630,
@@ -6875,7 +6875,7 @@
               "slotId": 4,
               "slot": "WR",
               "points": null,
-              "projection": 14.21583746,
+              "projection": 14.213048,
               "scoringPeriodId": 17
             },
             {
@@ -6927,18 +6927,6 @@
               "scoringPeriodId": 17
             },
             {
-              "id": 2576925,
-              "name": "Darren Waller",
-              "proTeamId": 29,
-              "positionId": 4,
-              "position": "TE",
-              "slotId": 20,
-              "slot": "BN",
-              "points": null,
-              "projection": 6.16542526,
-              "scoringPeriodId": 17
-            },
-            {
               "id": 4035538,
               "name": "David Montgomery",
               "proTeamId": 34,
@@ -6971,7 +6959,7 @@
               "slotId": 0,
               "slot": "QB",
               "points": null,
-              "projection": 16.36672635,
+              "projection": 16.364887,
               "scoringPeriodId": 17
             },
             {
@@ -7043,12 +7031,24 @@
               "slotId": 20,
               "slot": "BN",
               "points": null,
-              "projection": 5.25221258,
+              "projection": 5.254189,
+              "scoringPeriodId": 17
+            },
+            {
+              "id": 4431487,
+              "name": "Savion Williams",
+              "proTeamId": 9,
+              "positionId": 3,
+              "position": "WR",
+              "slotId": 20,
+              "slot": "BN",
+              "points": null,
+              "projection": 10.19793032,
               "scoringPeriodId": 17
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 103.094553
+          "awayLiveProjection": 103.0899242
         }
       ]
     }
