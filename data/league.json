@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2026-12-29T22:27:47.255238+00:00",
+  "updatedAt": "2026-12-30T02:54:00.451888+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -2156,8 +2156,8 @@
           "proTeamId": 8,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 24.35741761,
           "scoringPeriodId": 17
@@ -2168,8 +2168,8 @@
           "proTeamId": 13,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 19.23814634,
           "scoringPeriodId": 17
@@ -2192,8 +2192,8 @@
           "proTeamId": 27,
           "positionId": 3,
           "position": "WR",
-          "slotId": 4,
-          "slot": "WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 9.96720593,
           "scoringPeriodId": 17
@@ -2288,8 +2288,8 @@
           "proTeamId": 16,
           "positionId": 3,
           "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 4,
+          "slot": "WR",
           "points": null,
           "projection": 11.03648932,
           "scoringPeriodId": 17
@@ -4853,7 +4853,7 @@
           "homeLivePoints": 0.0,
           "homeLiveProjection": 114.33489512,
           "awayPoints": 0.0,
-          "awayProjection": 140.71371004,
+          "awayProjection": 141.78299343,
           "awayRoster": [
             {
               "id": 4429795,
@@ -4861,8 +4861,8 @@
               "proTeamId": 8,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 24.35741761,
               "scoringPeriodId": 17
@@ -4873,8 +4873,8 @@
               "proTeamId": 13,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 19.23814634,
               "scoringPeriodId": 17
@@ -4897,8 +4897,8 @@
               "proTeamId": 27,
               "positionId": 3,
               "position": "WR",
-              "slotId": 4,
-              "slot": "WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 9.96720593,
               "scoringPeriodId": 17
@@ -4993,8 +4993,8 @@
               "proTeamId": 16,
               "positionId": 3,
               "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 4,
+              "slot": "WR",
               "points": null,
               "projection": 11.03648932,
               "scoringPeriodId": 17
@@ -5037,7 +5037,7 @@
             }
           ],
           "awayLivePoints": 0.0,
-          "awayLiveProjection": 140.71371004
+          "awayLiveProjection": 141.78299343
         },
         {
           "id": 99,
