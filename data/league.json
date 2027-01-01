@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "ESPN",
   "available": true,
-  "updatedAt": "2027-01-01T04:55:04.114339+00:00",
+  "updatedAt": "2027-01-01T13:19:23.945308+00:00",
   "league": {
     "id": 1294118495,
     "name": "Liga Papeo2",
@@ -778,8 +778,8 @@
           "proTeamId": 25,
           "positionId": 2,
           "position": "RB",
-          "slotId": 20,
-          "slot": "BN",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
           "projection": 15.85269305,
           "scoringPeriodId": 17
@@ -850,8 +850,8 @@
           "proTeamId": 26,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 8.95769307,
           "scoringPeriodId": 17
@@ -2358,8 +2358,8 @@
           "proTeamId": 25,
           "positionId": 2,
           "position": "RB",
-          "slotId": 2,
-          "slot": "RB",
+          "slotId": 20,
+          "slot": "BN",
           "points": null,
           "projection": 0.0,
           "scoringPeriodId": 17
@@ -2406,8 +2406,8 @@
           "proTeamId": 28,
           "positionId": 2,
           "position": "RB",
-          "slotId": 3,
-          "slot": "RB/WR",
+          "slotId": 2,
+          "slot": "RB",
           "points": null,
           "projection": 9.44074884,
           "scoringPeriodId": 17
@@ -2521,15 +2521,15 @@
           "scoringPeriodId": 17
         },
         {
-          "id": 4869132,
-          "name": "Reggie Virgil",
-          "proTeamId": 22,
-          "positionId": 3,
-          "position": "WR",
-          "slotId": 20,
-          "slot": "BN",
+          "id": 4360516,
+          "name": "Tyrone Tracy Jr.",
+          "proTeamId": 19,
+          "positionId": 2,
+          "position": "RB",
+          "slotId": 3,
+          "slot": "RB/WR",
           "points": null,
-          "projection": 10.46386669,
+          "projection": 9.67588479,
           "scoringPeriodId": 17
         }
       ]
@@ -4667,7 +4667,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 15.0,
-          "homeProjection": 97.78172302,
+          "homeProjection": 107.45760781,
           "homeRoster": [
             {
               "id": 3117251,
@@ -4675,8 +4675,8 @@
               "proTeamId": 25,
               "positionId": 2,
               "position": "RB",
-              "slotId": 2,
-              "slot": "RB",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 0.0,
               "scoringPeriodId": 17
@@ -4723,8 +4723,8 @@
               "proTeamId": 28,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 2,
+              "slot": "RB",
               "points": null,
               "projection": 9.44074884,
               "scoringPeriodId": 17
@@ -4838,20 +4838,20 @@
               "scoringPeriodId": 17
             },
             {
-              "id": 4869132,
-              "name": "Reggie Virgil",
-              "proTeamId": 22,
-              "positionId": 3,
-              "position": "WR",
-              "slotId": 20,
-              "slot": "BN",
+              "id": 4360516,
+              "name": "Tyrone Tracy Jr.",
+              "proTeamId": 19,
+              "positionId": 2,
+              "position": "RB",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
-              "projection": 10.46386669,
+              "projection": 9.67588479,
               "scoringPeriodId": 17
             }
           ],
           "homeLivePoints": 15.0,
-          "homeLiveProjection": 97.78172302,
+          "homeLiveProjection": 107.45760781,
           "awayPoints": 0.0,
           "awayProjection": 142.86787305,
           "awayRoster": [
@@ -5840,7 +5840,7 @@
           "homeChance": null,
           "rosterScoringPeriodId": 17,
           "homePoints": 48.5,
-          "homeProjection": 140.78254362,
+          "homeProjection": 147.6775436,
           "homeRoster": [
             {
               "id": 4362628,
@@ -5944,8 +5944,8 @@
               "proTeamId": 25,
               "positionId": 2,
               "position": "RB",
-              "slotId": 20,
-              "slot": "BN",
+              "slotId": 3,
+              "slot": "RB/WR",
               "points": null,
               "projection": 15.85269305,
               "scoringPeriodId": 17
@@ -6016,8 +6016,8 @@
               "proTeamId": 26,
               "positionId": 2,
               "position": "RB",
-              "slotId": 3,
-              "slot": "RB/WR",
+              "slotId": 20,
+              "slot": "BN",
               "points": null,
               "projection": 8.95769307,
               "scoringPeriodId": 17
@@ -6036,7 +6036,7 @@
             }
           ],
           "homeLivePoints": 48.5,
-          "homeLiveProjection": 140.78254362,
+          "homeLiveProjection": 147.6775436,
           "awayPoints": 38.1,
           "awayProjection": 140.55044051,
           "awayRoster": [
